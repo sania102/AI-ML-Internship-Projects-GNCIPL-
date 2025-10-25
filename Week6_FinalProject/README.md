@@ -3,19 +3,19 @@ Hi,
 This is my final project for the AI/ML internship – a **Sentiment Analysis** model using Twitter data, enhanced with **data augmentation** techniques to improve performance.
 
 
-## ** Project Title**
+##  Project Title
 
-**Create synthetic credit card transactions for fraud detection**
+Create synthetic credit card transactions for fraud detection
 
 ---
 
-## ** Objective**
+## Objective
 
 The main goal of this project is to classify tweets as **Positive** or **Negative** sentiments and improve the model's accuracy by generating additional synthetic training data using **EDA (Easy Data Augmentation)** techniques like synonym replacement, random swap, insertion, and deletion.
 
 ---
 
-## ** Dataset**
+## Dataset
 
 * **Name:** `training.1600000.processed.noemoticon.csv`
 * **Source:** Twitter Sentiment Analysis Dataset
@@ -24,7 +24,7 @@ The main goal of this project is to classify tweets as **Positive** or **Negativ
 
 ---
 
-## ** Steps I Followed**
+##  Steps I Followed
 
 1. **Loaded and cleaned** the dataset
 
@@ -52,8 +52,7 @@ The main goal of this project is to classify tweets as **Positive** or **Negativ
 
 ---
 
-## ** Models & Files Generated**
-
+##  Models & Files Generated
 * `logistic_augmented.pkl` – Trained Logistic Regression model (after augmentation)
 * `rf_augmented.pkl` – Trained Random Forest model (after augmentation)
 * `tfidf_vectorizer_augmented.pkl` – TF-IDF vectorizer used for features
@@ -62,14 +61,14 @@ The main goal of this project is to classify tweets as **Positive** or **Negativ
 
 ---
 
-## ** Results**
+## Results
 
 * Both models showed **improved accuracy and F1-score** after augmentation
 * Logistic Regression performed slightly better than Random Forest on this dataset
 
 ---
 
-## ** How to Run the Code**
+##  How to Run the Code
 
 1. Make sure you have **Python 3.x** installed.
 2. Install required packages:
@@ -84,7 +83,7 @@ The main goal of this project is to classify tweets as **Positive** or **Negativ
 
 ---
 
-## ** Future Improvements**
+##  Future Improvements
 
 * Try **deep learning models** like LSTMs or Transformers (BERT)
 * Expand augmentation to include **back-translation**
